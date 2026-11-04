@@ -6,6 +6,8 @@ Run Fish Audio Drama 3 in Turkish on a single 16 GB GPU, about 2.7 times faster 
 
 Weights and full results are on Hugging Face at [kasparovabi/drama-3-tr-speaker](https://huggingface.co/kasparovabi/drama-3-tr-speaker). How it was built is written up on [dev.to](https://dev.to/kasparovabi/teaching-a-35b-voice-model-to-speak-turkish-on-one-16-gb-card-1ppl) and in Turkish on [Medium](https://medium.com/@snth9/35-milyar-parametrelik-ses-modelini-tek-16-gb-kartta-t%C3%BCrk%C3%A7e-konu%C5%9Fturmak-246e3f624260).
 
+**Try it in your browser** in the [Hugging Face Space](https://huggingface.co/spaces/kasparovabi/drama-3-tr-speaker). It runs on ZeroGPU, so the first request may wait a little for a GPU.
+
 **Built with Fish Audio.** This project uses [Fish Audio Drama 3](https://huggingface.co/fishaudio/drama-3) and [fish-speech](https://github.com/fishaudio/fish-speech). It is not affiliated with or endorsed by Fish Audio.
 
 ## Results in one table
