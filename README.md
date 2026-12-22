@@ -24,15 +24,16 @@ Weights and full results are on Hugging Face at [kasparovabi/drama-3-tr-speaker]
 
 ## Setup
 
-Tested on Windows 11, Python 3.13, torch 2.14.1+cu132 and triton-windows 3.8.
+Tested on Windows 11, Python 3.13, torch 2.14.1+cu132 and triton-windows 3.8. On Linux, install `triton` in place of `triton-windows`; Linux has not been tested.
 
 ```bash
 git clone https://github.com/kasparovabi/drama-3-tr && cd drama-3-tr
 git clone https://github.com/fishaudio/fish-speech && git -C fish-speech checkout 5415669
+pip install torch==2.14.1+cu132 --extra-index-url https://download.pytorch.org/whl/cu132
+pip install triton-windows safetensors tokenizers soundfile omegaconf hydra-core scipy psutil einops einx loguru descript-audio-codec huggingface_hub
 hf download fishaudio/drama-3 --local-dir models/drama-3
 hf download kasparovabi/drama-3-tr-speaker speaker.safetensors config.json --local-dir .
 hf download kasparovabi/drama-3-tr-speaker trace_experts.pt --local-dir results
-pip install torch triton-windows safetensors tokenizers soundfile omegaconf hydra-core scipy psutil einops einx loguru descript-audio-codec
 ```
 
 ## Generate speech
